@@ -27,7 +27,7 @@ public class StarterBotTeleop extends OpMode {
     private DcMotor intake;
     private Servo servo;
 
-    private static final double INTAKE_POWER = 1.0;
+    private static final double INTAKE_POWER = -1.0;
 
     private boolean intakeOn = false;
     private boolean lastCrossButton = false;
